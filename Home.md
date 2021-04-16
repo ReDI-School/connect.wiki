@@ -1,7 +1,7 @@
 Hello hello!
 
 This wiki is becoming an overview of:
-- different tools the RED team team
+- different tools the RED team uses
 - how we work together - our workflow
 - where to find different assets
 
