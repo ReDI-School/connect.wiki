@@ -7,6 +7,8 @@ This wiki is becoming an overview of:
 
 We're just starting to put this wiki together, so please feel free to make any suggestions!
 
+The wiki will also contain the "onboarding checklist" for any new RED team members.
+
 ## Workflow: design tasks
 
 - **Track & define a design task:** we use Github issues (think of an issue like a “ticket”). Issues are created by a Product Owner ahead of a sprint, and refined/scoped/specced taking input from anyone on the RED team.
