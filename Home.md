@@ -22,3 +22,19 @@ The wiki will also contain the "onboarding checklist" for any new RED team membe
 - **How to track task stage/status?** move the issue into the appropriate column.
 - **Get a design task reviewed?** Move issue to the *Ready for Review* column on project board, tag the reviewers.
 - **Hand over completed work to developer:** export to Zeplin. Insert Zeplin link in the “developer” Github issue (of type *User Story* or *Task*)
+
+## Onboarding checklist
+
+1. Familiarize yourself with all the links in the sidebar to the right 👉
+  * The CON and TP Kanban boards track all ongoing work. Every item is called an _issue_. As work progresses on an issue, it gets moved through the columns, from left to right.
+  * Miro is the place where we store various visual assets: user story maps, personas, and a few recordings
+  * The TP Prep timeline for HR Summit shows how we're preparing for the HR Summit on July 8th, the launch date for Talent Pool
+2. Make sure you received invites from @ericbolikowski to all the tools: Github, Miro, Figma, Google Drive. If you're a developer, you also need to get some environment variables, also from @ericbolikowski.
+3. Play around in the ReDI Connect *demo environment*:
+> Check the card named “Access to demo environment” on the [ReDI Connect project board](https://github.com/talent-connect/connect/projects/11). It offers details on how you can access the ReDI Connect demo environment. This is the place to go crazy! Create however many users you like, try whatever interactions… a good way to get a feel for the two personas ReDI Connect addresses: mentors and mentees.
+>
+> A typical recipe: sign up as mentor and mentee. Log into admin to approve both users. Play around creating profiles for both. Have your mentee apply to your mentor. Then have the mentor log some mentoring sessions. Finally, have the mentor or mentee report a problem.
+> 
+> It’s relatively straightforward to do using two tricks:
+> - Your main browser window + incognito window
+> - To get around the “only one user per email address” restriction, sign up as myemailaddress+1@gmail.com, myemailaddress+2@gmail.com, myemailaddress+3@gmail.com etc. If you’ve not heard of this trick: all the emails will still make it to your inbox.
