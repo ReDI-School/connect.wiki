@@ -8,3 +8,9 @@
 - [Figma: ReDI Connect & Talent Pool designs](https://www.figma.com/file/vzgqgFqcLhR6Vq84AOG608/ReDI-Connect-and-Talent-Pool-designs?node-id=0%3A741)
 
 Talk to @ericbolikowski if you don't have access to any of the above.
+
+## Resources for Sprint of May 10th 2021
+
+CV Builder MVP, usability tests:
+- [Interview script](https://docs.google.com/document/d/1UPXR8JeVjxBTisl3UZUY0li1RxASG_GrWFyK_uX2900/edit)
+- [Interview schedule](https://docs.google.com/spreadsheets/d/1K3TjWekgQ2IJovh9NLSwGCarwc-4_juZPIPzX3kbqvM/edit?usp=sharing)
