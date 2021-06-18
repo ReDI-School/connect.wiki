@@ -7,9 +7,6 @@
 - [CON kanban board](https://github.com/talent-connect/connect/projects/11)
 - [TP kanban board](https://github.com/talent-connect/connect/projects/12)
 - [Figma: ReDI Connect & Talent Pool designs](https://www.figma.com/file/vzgqgFqcLhR6Vq84AOG608/ReDI-Connect-and-Talent-Pool-designs?node-id=0%3A741)
+- [CON & TP Picking Lists](https://docs.google.com/spreadsheets/d/1YZv7RtQPnlMKEzZqh0m5Yt1BZwvnBbfba_E3-sFy9Ww/edit#gid=1910829192)
 
 Talk to @ericbolikowski if you don't have access to any of the above.
-
-## Resources for Sprint of Monday 31st of May
-
-- [Talent Pool: Picking Lists](https://docs.google.com/spreadsheets/d/1YZv7RtQPnlMKEzZqh0m5Yt1BZwvnBbfba_E3-sFy9Ww/edit#gid=1910829192)
