@@ -9,6 +9,23 @@ We're just starting to put this wiki together, so please feel free to make any s
 
 The wiki will also contain the "onboarding checklist" for any new RED team members.
 
+## Access to demo environment
+
+Note: the demo environment might be reset at any time; assume that any date in it might get lost at any time.
+
+### Admin panel
+- https://admin.demo.connect.redi-school.org
+- User/password cloud-accounts@redi-school.org / cloud-accounts@redi-school.org
+
+### Frontend
+- https://app.demo.connect.redi-school.org
+- Create your own user, or use one of these pre-created users:
+- Mentor user/pwd: info@binarylights.com / info@binarylights.com
+- Mentee user/pwd: eric@binarylights.com / eric@binarylights.com
+
+### Backend server
+- https://api.demo.connect.redi-school.org/explorer
+
 ## Workflow: design tasks
 
 - **Track & define a design task:** we use Github issues (think of an issue like a “ticket”). Issues are created by a Product Owner ahead of a sprint, and refined/scoped/specced taking input from anyone on the RED team.
