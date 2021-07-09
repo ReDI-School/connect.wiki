@@ -18,10 +18,15 @@ Note: the demo environment might be reset at any time; assume that any date in i
 - User/password cloud-accounts@redi-school.org / cloud-accounts@redi-school.org
 
 ### Frontend
+
+*Connect*
 - https://app.demo.connect.redi-school.org
 - Create your own user, or use one of these pre-created users:
 - Mentor user/pwd: info@binarylights.com / info@binarylights.com
 - Mentee user/pwd: eric@binarylights.com / eric@binarylights.com
+
+*Talent Pool*
+- https://app.demo.talent-pool.redi-school.org
 
 ### Backend server
 - https://api.demo.connect.redi-school.org/explorer
