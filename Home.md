@@ -7,15 +7,15 @@ This wiki is becoming an overview of:
 
 We're just starting to put this wiki together, so please feel free to make any suggestions!
 
-The wiki will also contain the "onboarding checklist" for any new RED team members.
+The wiki also contains the "onboarding checklist" for any new RED team members.
 
 ## Access to demo environment
 
-Note: the demo environment might be reset at any time; assume that any date in it might get lost at any time.
+Note: the demo environment might be reset at any time; assume that any data in it might get lost at any time.
 
 ### Admin panel
 - https://admin.demo.connect.redi-school.org
-- User/password cloud-accounts@redi-school.org / cloud-accounts@redi-school.org
+- User/password: cloud-accounts@redi-school.org / cloud-accounts@redi-school.org
 
 ### Frontend
 
@@ -53,7 +53,7 @@ Note: the demo environment might be reset at any time; assume that any date in i
   * The TP Prep timeline for HR Summit shows how we're preparing for the HR Summit on July 8th, the launch date for Talent Pool
 2. Make sure you received invites from @ericbolikowski to all the tools: Github, Miro, Figma, Google Drive. If you're a developer, you also need to get some environment variables, also from @ericbolikowski.
 3. Play around in the ReDI Connect *demo environment*:
-> Check the card named “Access to demo environment” on the [ReDI Connect project board](https://github.com/talent-connect/connect/projects/11). It offers details on how you can access the ReDI Connect demo environment. This is the place to go crazy! Create however many users you like, try whatever interactions… a good way to get a feel for the two personas ReDI Connect addresses: mentors and mentees.
+> Check the “Access to demo environment” part above. It offers details on how you can access the ReDI Connect demo environment. This is the place to go crazy! Create however many users you like, try whatever interactions… a good way to get a feel for the two personas ReDI Connect addresses: mentors and mentees.
 >
 > A typical recipe: sign up as mentor and mentee. Log into admin to approve both users. Play around creating profiles for both. Have your mentee apply to your mentor. Then have the mentor log some mentoring sessions. Finally, have the mentor or mentee report a problem.
 > 
