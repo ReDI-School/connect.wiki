@@ -22,8 +22,8 @@ Note: the demo environment might be reset at any time; assume that any data in i
 *Connect*
 - https://app.demo.connect.redi-school.org
 - Create your own user, or use one of these pre-created users:
-- Mentor user/pwd: career+testmentor@redi-school.org / career+testmentor@redi-school.org
-- Mentee user/pwd: career+testmentee@redi-school.org / career+testmentee@redi-school.org
+- Mentor user/pwd: career+testmentor@redi-school.org / career+testmentor@redi-school.org*
+- Mentee user/pwd: career+testmentee@redi-school.org / career+testmentee@redi-school.org*
 
 *Talent Pool*
 - https://app.demo.talent-pool.redi-school.org
