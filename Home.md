@@ -24,7 +24,7 @@ Note: the demo environment might be reset at any time; assume that any data in i
 - Create your own user, or use one of these pre-created users:
 - Mentor user/pwd: career+testmentor@redi-school.org / career+testmentor@redi-school.org*
 - Mentee user/pwd: career+testmentee@redi-school.org / career+testmentee@redi-school.org*
-- After creating your own user, *approve yourself by logging into the admin panel* (log in > click _Edit_ button for your profile > click _Approve_)
+- After creating your own user, **approve yourself in the admin panel** (log in > click _Edit_ button for your profile > click _Approve_)
 
 *Talent Pool*
 - https://app.demo.talent-pool.redi-school.org
