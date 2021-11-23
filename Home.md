@@ -54,7 +54,7 @@ Note: the demo environment might be reset at any time; assume that any data in i
   * The TP Prep timeline for HR Summit shows how we're preparing for the HR Summit on July 8th, the launch date for Talent Pool
 2. Make sure you received invites from @ericbolikowski to all the tools: Github, Miro, Figma, Google Drive. If you're a developer, you also need to get some environment variables, also from @ericbolikowski.
 3. Play around in the ReDI Connect *demo environment*:
-> Check the “Access to demo environment” part above. It offers details on how you can access the ReDI Connect demo environment. This is the place to go crazy! Create however many users you like, try whatever interactions… a good way to get a feel for the two personas ReDI Connect addresses: mentors and mentees.
+> Check the “Access to demo environment” part above :point_up: It offers details on how you can access the ReDI Connect demo environment. This is the place to go crazy! Create however many users you like, try whatever interactions… a good way to get a feel for the two personas ReDI Connect addresses: mentors and mentees.
 >
 > A typical recipe: sign up as mentor and mentee. Log into admin to approve both users. Play around creating profiles for both. Have your mentee apply to your mentor. Then have the mentor log some mentoring sessions. Finally, have the mentor or mentee report a problem.
 > 
