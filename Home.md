@@ -62,4 +62,4 @@ Note: the demo environment might be reset at any time; assume that any data in i
 > - Your main browser window + incognito window
 > - To get around the “only one user per email address” restriction, sign up as myemailaddress+1@gmail.com, myemailaddress+2@gmail.com, myemailaddress+3@gmail.com etc. If you’ve not heard of this trick: all the emails will still make it to your inbox.
 
-4. If you're a developer, schedule a pair coding session with a team member. Preferably with another volunteer, otherwise with @ericbolikowski or @helloanil
+4. If you're a developer, pick a ticket (ask for one or self-assign) and schedule a pair coding session with another team member to do it together. The point is to familiarize yourself with how we do work in the codebase. Preferably pair up with another volunteer, otherwise with @ericbolikowski or @helloanil
