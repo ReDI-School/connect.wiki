@@ -34,12 +34,17 @@ Note: the demo environment might be reset at any time; assume that any data in i
 
 ## Workflow: design tasks
 
-- **Track & define a design task:** we use Github issues (think of an issue like a “ticket”). Issues are created by a Product Owner ahead of a sprint, and refined/scoped/specced taking input from anyone on the RED team.
-- **When is a design task done?** Check the Github issue *Acceptance Criteria* (also popularly called “Definition of Done”) or tease the Product Owner till they’ve defined them.
-- **What product does a design task belong to:** put the Github issue on the product’s *project board*
-- **Work on designs:** create a new *Page* in the Master design file
-- **Document your work:** leave comments and summaries in the page documenting *what* was changed and *why* it was changed
-- **Work/document research plans, scripts, other artefacts not fitting into Figma:** go to the RED Team Google Drive folder > create new folder (template: `#<github issue number> <github issue title>`). Keep your work files (artefacts) in the folder. Put links in Github issue and/or Figma to asset(s) in the folder.
+- **What product does a design task belong to:** Design tasks are splited in the different project boards, depending on the product. There are cases where a designer might work in a common task for both of products. 
+- **Track & define a design task:** we use Github issues (think of an issue like a “ticket”). Issues are created by a Product Owner and a Design Lead and refined/scoped/specced taking input from anyone on the RED team.
+- **When is a design task done?** The issue is moved to Ready for Execution as soon as the designer is done with the task and the work is reviewed by the Design Lead, alongside with the design team members.
+
+- **Work on designs:**
+1. Create a *File* under *Work in Progress* project in Figma
+2. You can find the Foundational Designs (Production Screens) in the [Product Design Flows](https://www.figma.com/file/EriU3fzYpx82e22dqpjTiI/%5BDesign%5D-ReDI-Product-Design-Flows?t=EK7OdlJMxxMgVYdS-6)file
+3. Copy the screens you need for the screen and work inside of your own file
+4. 💡 **Tips**
+> - Always **Document your work:** leave comments and summaries in the page documenting *what* was changed and *why* it was changed
+> - **Work/document research plans, scripts, other artefacts not fitting into Figma:** go to the RED Team Google Drive folder > create new > folder (template: `#<github issue number> <github issue title>`). Keep your work files (artefacts) in the folder. Put links in Github issue and/or Figma to asset(s) in the folder.
 - **Blocked on a task?** Use weekly Design Office Hours with Melonnie, or Product Office Hours, or ping a Product Owner in Slack.
 - **View versions of the design?** Go to Figma > open page > click *File* > *Show Version History*
 - **How to track task stage/status?** move the issue into the appropriate column.
