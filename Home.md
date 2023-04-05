@@ -40,16 +40,19 @@ Note: the demo environment might be reset at any time; assume that any data in i
 
 **Working on designs:**
 1. Create a *File* under *Work in Progress* project in Figma
+   * File naming convention: (IssueNumber)(Platform)Initiative_Name
 2. You can find the Foundational Designs (Production Screens) in the [Product Design Flows](https://www.figma.com/file/EriU3fzYpx82e22dqpjTiI/%5BDesign%5D-ReDI-Product-Design-Flows?t=EK7OdlJMxxMgVYdS-6) file
 3. Copy the screens you need for the screen and work inside of your own file
-4. 💡 **Tips**
-   * Always **Document your work:** leave comments and summaries in the page documenting *what* was changed and *why* it was changed
-   * **Work/document research plans, scripts, other artefacts not fitting into Figma:** go to the RED Team Google Drive folder > create new > folder (template: `#<github issue number> <github issue title>`). Keep your work files (artefacts) in the folder. Put links in Github issue and/or Figma to asset(s) in the folder.
-5.**Blocked on a task?** Use bi-weekly Design Happy Hour, ping Product Owner, Design Lead or your design colleagues in Slack.
-6. **How to track task stage/status?** move the issue into the appropriate column.
-7. **Get a design task reviewed?** Move issue to the *Ready for Review* column on project board, tag the reviewers.
-8. **Hand over completed work to developer:** Edit the issue and add the important informations regarding your deliverables (Figma file link, assets link, etc).
-9. **Keep Figma up to date**: Move your designs to [Product Design Flows](https://www.figma.com/file/EriU3fzYpx82e22dqpjTiI/%5BDesign%5D-ReDI-Product-Design-Flows?t=EK7OdlJMxxMgVYdS-6) file, in order to make sure we always have the designs up to date.
+4. Make sure you are using the DesignSystem. You can learn more about it [here](https://github.com/talent-connect/connect/wiki/ReDI-Design-System#figma).
+5. **How to track task stage/status?** move the issue into the appropriate column.
+6. **Get a design task reviewed?** Move issue to the *Ready for Review* column on project board, tag the reviewers.
+7. **Hand over completed work to developer:** Edit the issue and add the important informations regarding your deliverables (Figma file link, assets link, etc).
+8. **Keep Figma up to date**: Move your designs to [Product Design Flows](https://www.figma.com/file/EriU3fzYpx82e22dqpjTiI/%5BDesign%5D-ReDI-Product-Design-Flows?t=EK7OdlJMxxMgVYdS-6) file, in order to make sure we always have the designs up to date.
+
+**💡 Tips**
+ * Always **Document your work:** leave comments and summaries in the page documenting *what* was changed and *why* it was changed
+ * **Work/document research plans, scripts, other artefacts not fitting into Figma:** go to the RED Team Google Drive folder > create new > folder (template: `#<github issue number> <github issue title>`). Keep your work files (artefacts) in the folder. Put links in Github issue and/or Figma to asset(s) in the folder.
+ *Blocked on a task?** Use bi-weekly Design Happy Hour, ping Product Owner, Design Lead or your design colleagues in Slack.
 
 ## Onboarding checklist
 
