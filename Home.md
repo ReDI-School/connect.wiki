@@ -43,8 +43,8 @@ Note: the demo environment might be reset at any time; assume that any data in i
 2. You can find the Foundational Designs (Production Screens) in the [Product Design Flows](https://www.figma.com/file/EriU3fzYpx82e22dqpjTiI/%5BDesign%5D-ReDI-Product-Design-Flows?t=EK7OdlJMxxMgVYdS-6)file
 3. Copy the screens you need for the screen and work inside of your own file
 4. 💡 **Tips**
-> - Always **Document your work:** leave comments and summaries in the page documenting *what* was changed and *why* it was changed
-> - **Work/document research plans, scripts, other artefacts not fitting into Figma:** go to the RED Team Google Drive folder > create new > folder (template: `#<github issue number> <github issue title>`). Keep your work files (artefacts) in the folder. Put links in Github issue and/or Figma to asset(s) in the folder.
+* Always **Document your work:** leave comments and summaries in the page documenting *what* was changed and *why* it was changed
+* **Work/document research plans, scripts, other artefacts not fitting into Figma:** go to the RED Team Google Drive folder > create new > folder (template: `#<github issue number> <github issue title>`). Keep your work files (artefacts) in the folder. Put links in Github issue and/or Figma to asset(s) in the folder.
 - **Blocked on a task?** Use weekly Design Office Hours with Melonnie, or Product Office Hours, or ping a Product Owner in Slack.
 - **View versions of the design?** Go to Figma > open page > click *File* > *Show Version History*
 - **How to track task stage/status?** move the issue into the appropriate column.
