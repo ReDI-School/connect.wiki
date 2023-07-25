@@ -34,7 +34,7 @@ Note: the demo environment might be reset at any time; assume that any data in i
 
 ## Workflow: design tasks
 
-- **What product does a design task belong to:** Design tasks are listed in two project boards on GitHub ([TP Board](https://github.com/talent-connect/connect/projects/12) and [CON Board](https://github.com/talent-connect/connect/projects/11)), `In Design` tabs. There are cases where a designer might work on a common task for both of the products. 
+- **What product does a design task belong to:** Design tasks are listed in two project boards on GitHub ([TP Board](https://github.com/talent-connect/connect/projects/12) and [CON Board](https://github.com/talent-connect/connect/projects/11)), marked with `UX/UI Design` labels. `In Design` tabs contain tickets that are ready to be taken into work. There are cases where a designer might work on a common task for both of the products. 
 - **Track & define a design task:** We use GitHub issues (think of an issue like a “ticket”). Issues are created by a Product Owner, designer, or developer and refined/scoped/specced taking input from anyone on the RED team.
 - **When is a design task done?** The issue is moved to Ready for Execution as soon as the designer is done with the task and the work is reviewed by the Product Owner & Design Team (Ligia and Rita, alongside the other design team volunteers).
 
