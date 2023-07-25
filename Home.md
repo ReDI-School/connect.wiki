@@ -11,9 +11,7 @@ This Wiki page also contains the "Onboarding Checklist" for any new RED team mem
 
 Note: the demo environment might be reset at any time; assume that any data in it might get lost at any time.
 
-### Admin panel (READ ONLY)
-
-After we went live with the CON/TP Salesforce integration, this admin panel doesn't get updated anymore and is READ ONLY.
+### Admin panel 
 
 - https://admin.demo.connect.redi-school.org
 - User/password: cloud-accounts@redi-school.org / cloud-accounts@redi-school.org
