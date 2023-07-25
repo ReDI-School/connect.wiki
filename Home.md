@@ -34,9 +34,9 @@ Note: the demo environment might be reset at any time; assume that any data in i
 
 ## Workflow: design tasks
 
-- **What product does a design task belong to:** Design tasks are splited in the different project boards, depending on the product. There are cases where a designer might work in a common task for both of products. 
+- **What product does a design task belong to:** Design tasks are splited into two project boards on GitHub ([TP Board](https://github.com/talent-connect/connect/projects/12) and [CON Board](https://github.com/talent-connect/connect/projects/11)), depending on the product. There are cases where a designer might work in a common task for both of products. 
 - **Track & define a design task:** we use Github issues (think of an issue like a “ticket”). Issues are created by a Product Owner and a Design Lead and refined/scoped/specced taking input from anyone on the RED team.
-- **When is a design task done?** The issue is moved to Ready for Execution as soon as the designer is done with the task and the work is reviewed by the Design Lead, alongside with the design team members.
+- **When is a design task done?** The issue is moved to Ready for Execution as soon as the designer is done with the task and the work is reviewed by the Design Lead or Design Mentor, alongside with the design team members.
 
 **Working on designs:**
 1. Create a *File* under *Work in Progress* project in Figma
