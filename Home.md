@@ -39,7 +39,7 @@ Note: the demo environment might be reset at any time; assume that any data in i
 - **When is a design task done?** The link to the finished design should be added to the ticket. The ticket should be moved to `Ready for Execution` tab on the board after the designer is done with the task and the work has been reviewed by the Product Owner & Design Team (Ligia and Rita, alongside the other design team volunteers). 
 
 **Working on designs:**
-1. Create a *File* under *Work in Progress* project in Figma
+1. Create a *File* under *Work in Progress* project in Figma [here](https://www.figma.com/files/project/29975024/Work-in-Progress?fuid=1179358683768995498)
    * File naming convention: (IssueNumber)(Platform)Initiative_Name
 2. You can find the Foundational Designs (Production Screens) in the [Product Design Flows](https://www.figma.com/file/EriU3fzYpx82e22dqpjTiI/%5BDesign%5D-ReDI-Product-Design-Flows?t=EK7OdlJMxxMgVYdS-6) file
 3. Copy the screens you need for the screen and work inside of your own file
