@@ -42,7 +42,7 @@ Note: the demo environment might be reset at any time; assume that any data in i
 1. Create a *File* under *Work in Progress* project in Figma [here](https://www.figma.com/files/project/29975024/Work-in-Progress?fuid=1179358683768995498)
    * File naming convention: (IssueNumber)(Platform)Initiative_Name
 2. You can find the Foundational Designs (Production Screens) in the [Product Design Flows](https://www.figma.com/file/EriU3fzYpx82e22dqpjTiI/%5BDesign%5D-ReDI-Product-Design-Flows?t=EK7OdlJMxxMgVYdS-6) file
-3. Copy the screens you need for the screen and work inside of your own file
+3. Copy the screens you need for the screen and work inside of your own file.
 4. Make sure you are using the ReDI Design System, which is a work in progress in the following files: [Common Library](https://www.figma.com/file/UcOqDOybhmCiKHeRp8GLjH/01-Common-Library?type=design&node-id=2-544&mode=design&t=z1OlDXiJRJijAhBo-0), [ReDI Connect DS](https://www.figma.com/file/rpLgETHQVhC6LbZ8PlrJxA/03-ReDI-Connect-DS?type=design&t=tR7dcDqREdIe1a4h-6) and [ReDI Talent Pool DS](https://www.figma.com/file/LwJtBK1EJipcd0RIRgW5Q5/02-ReDI-Talent-Pool-DS?type=design&t=tR7dcDqREdIe1a4h-6).
 5. **How to track task stage/status?** When you start working on the ticket, please assign it to yourself. Once the work is done, please add the link to the finished design to the ticket and move the ticket to the `QA by DevLead, DesignLead & PO` column.
 6. **Get a design task reviewed?** Move the ticket to the *Ready for Review* column on the project board, and tag the reviewers.
@@ -50,9 +50,8 @@ Note: the demo environment might be reset at any time; assume that any data in i
 8. **Keep Figma up to date**: Move your designs to [Product Design Flows](https://www.figma.com/file/EriU3fzYpx82e22dqpjTiI/%5BDesign%5D-ReDI-Product-Design-Flows?t=EK7OdlJMxxMgVYdS-6) file, in order to make sure we always have the designs up to date.
 
 **💡 Tips**
- * Always **Document your work:** leave comments and summaries in the page documenting *what* was changed and *why* it was changed
- * **Work/document research plans, scripts, other artefacts not fitting into Figma:** go to the RED Team Google Drive folder > create new > folder (template: `#<github issue number> <github issue title>`). Keep your work files (artefacts) in the folder. Put links in Github issue and/or Figma to asset(s) in the folder.
- *Blocked on a task?** Use bi-weekly Design Happy Hour, ping Product Owner, Design Lead or your design colleagues in Slack.
+ * Always **Document your work:** leave comments and summaries in the page documenting *what* was changed and *why* it was changed.
+ * **Blocked on a task?** Use bi-weekly Design Happy Hour, ping the Product Owner, Design Lead, or your design colleagues in Slack.
 
 ## Onboarding checklist
 
