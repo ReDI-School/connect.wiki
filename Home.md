@@ -1,19 +1,20 @@
 Hello hello!
 
-This wiki is becoming an overview of:
+This Wiki is an overview of:
 - different tools the RED team uses
 - how we work together - our workflow
 - where to find different assets
 
-We're just starting to put this wiki together, so please feel free to make any suggestions!
-
-The wiki also contains the "onboarding checklist" for any new RED team members.
+This Wiki page also contains the "Onboarding Checklist" for any new RED team member.
 
 ## Access to demo environment
 
 Note: the demo environment might be reset at any time; assume that any data in it might get lost at any time.
 
-### Admin panel
+### Admin panel (READ ONLY)
+
+After we went live with the CON/TP Salesforce integration, this admin panel doesn't get updated anymore and is READ ONLY.
+
 - https://admin.demo.connect.redi-school.org
 - User/password: cloud-accounts@redi-school.org / cloud-accounts@redi-school.org
 
