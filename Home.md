@@ -31,7 +31,7 @@ Note: the demo environment might be reset at any time; assume that any data in i
 ### Backend server
 - https://api.demo.connect.redi-school.org/explorer
 
-## Workflow: design tasks
+## Designer Workflow
 
 - **What product does a design task belong to:** Design tasks are listed in two project boards on GitHub ([TP Board](https://github.com/talent-connect/connect/projects/12) and [CON Board](https://github.com/talent-connect/connect/projects/11)), marked with `UX/UI Design` labels. `In Design` tabs contain tickets that are ready to be taken into work. There are cases where a designer might work on a common task for both of the products. 
 - **Track & define a design task:** We use GitHub issues (think of an issue like a “ticket”). Issues are created by a Product Owner, designer, or developer and refined/scoped/specced taking input from anyone on the RED team.
@@ -56,8 +56,7 @@ Note: the demo environment might be reset at any time; assume that any data in i
 
 1. Familiarize yourself with all the links in the sidebar to the right 👉
   * The CON and TP Kanban boards track all ongoing work. Every item is called an _issue_. As work progresses on an issue, it gets moved through the columns, from left to right.
-  * Miro is the place where we store various visual assets: user story maps, personas, and a few recordings
-  * The TP Prep timeline for HR Summit shows how we're preparing for the HR Summit on July 8th, the launch date for Talent Pool
+  * Miro is the place where we store various visual assets (user story maps, personas, user testing interviews, retrospectives, etc.).
 2. Make sure you received invites from @ericbolikowski to all the tools: Github, Miro, Figma, Google Drive. If you're a developer, you also need to get some environment variables, also from @ericbolikowski.
 3. Play around in the ReDI Connect *demo environment*:
 > Check the “Access to demo environment” part above :point_up: It offers details on how you can access the ReDI Connect demo environment. This is the place to go crazy! Create however many users you like, try whatever interactions… a good way to get a feel for the two personas ReDI Connect addresses: mentors and mentees.
