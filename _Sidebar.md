@@ -1,12 +1,11 @@
 ## Key Links
 
+- [CON Kanban board](https://github.com/talent-connect/connect/projects/11)
+- [TP Kanban board](https://github.com/talent-connect/connect/projects/12)
+- [CON/TP Figma designs](https://www.figma.com/files/team/968809374628341438/RED-Team?fuid=1179358683768995498) (you'll find detailed guide in the [Designers Onboarding](https://github.com/talent-connect/connect/wiki#workflow-design-tasks)) 
+- [TP Miro board](https://miro.com/app/board/o9J_l0Zm1Gk=/)
+- [CON Miro board](https://miro.com/app/board/o9J_l0Zj0O4=/?moveToWidget=3458764540022063100&cot=14)
 - [Google Drive RED Team Folder](https://drive.google.com/drive/u/0/folders/17aBk9Ovagw6zYqKmZW_ZzU_fqFLgFaA6)
-- [TP: Prep timeline for HR Summit](https://www.notion.so/binarylights/38a6aaf713b94958b3c80b706363c187?v=00955a9a82de405095c1185b068f85fa)
-- [Miro board](https://miro.com/app/board/o9J_lbSLW-8=/)
-- [Retrospectives](https://miro.com/app/board/o9J_lOcifs4=/)
-- [CON kanban board](https://github.com/talent-connect/connect/projects/11)
-- [TP kanban board](https://github.com/talent-connect/connect/projects/12)
-- [Figma: ReDI Connect & Talent Pool designs](https://www.figma.com/file/vzgqgFqcLhR6Vq84AOG608/ReDI-Connect-and-Talent-Pool-designs?node-id=0%3A741)
-- [CON & TP Picking Lists](https://docs.google.com/spreadsheets/d/1YZv7RtQPnlMKEzZqh0m5Yt1BZwvnBbfba_E3-sFy9Ww/edit#gid=1910829192)
+- [CON/TP Picking Lists](https://docs.google.com/spreadsheets/d/1YZv7RtQPnlMKEzZqh0m5Yt1BZwvnBbfba_E3-sFy9Ww/edit#gid=1910829192)
 
 Talk to @ericbolikowski if you don't have access to any of the above.
